@@ -20,6 +20,18 @@ The main framework of JASP does not have enough unit tests. The JASP-Tests sub-p
 **Recommendations** - This is a rather large project, so a good proposal would contain the functionality that will be tested - this would involve going through the codebase and identifying some of the major parts to be tested.
 
 
+## Testing Statistical Analyses
 
+Many of the JASP analyses in 'Common' module have unit tests. This project involves writing unit tests for the other modules 'Summary stats', 'Network'. We use the R package [testthat](https://github.com/r-lib/testthat) for implementing tests. Note that certain for certain analyses, the testing is not straight forward (they might use some sort of randomization). An added advantage of this task is that you will gain insight of various statistical analyses.
+
+**Difficulty** - 8/10
+
+**Deliverables** - Improved testing for analyses
+
+**Necessary knowledge** - A good understanding of R language. Knowledge of the analyses is an added advantage (if not, resources will be provided)
+
+**Potential mentor(s)** - Don
+
+**Recommendations** - Many analyses already [have unit tests](https://github.com/jasp-stats/jasp-desktop/tree/development/JASP-Tests/R/tests/testthat). We recommend that you take a look at this to get a basic understanding. A good point to start is to write tests for the Summary stats module. These are straight forward. A good proposal will include the ways to tackle analyses that involve sampling.
 
 

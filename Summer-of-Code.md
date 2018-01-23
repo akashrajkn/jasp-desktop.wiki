@@ -6,7 +6,7 @@ Please note that this list does not include all the possible projects; new and i
 
 **If you are looking to get started with JASP development**, please go through the development docs mentioned in our github page.
 
-# Tests for core JASP
+## Tests for core JASP
 The main framework of JASP does not have enough unit tests. The JASP-Tests sub-project has a few tests that have not been maintained for a long time. This project involves writing a few tests for some of the core functionality using the [https://doc.qt.io/archives/qt-4.8/qtestlib-manual.html](QTestLib framework) (You are welcome to explore and set up the [https://github.com/google/googletest](googletest) framework)
 
 **Difficulty** - 7/10

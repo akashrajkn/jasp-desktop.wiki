@@ -58,7 +58,7 @@ JASP recently moved to Qt 5.10 (Got rid of the deprecated WebKit and to use the 
 
 ## 4. Machine Learning Module
 
-A machine learning module containing many of the common analyses. This project has been going on for some time now. It lives in the machineLearningCommon branch. The goal is to release the module with the following analyses - K-means clustering, random forest, KNN (Regression and Classification counterparts). The UI elements have already been made, and some of the analyses have basic functionality (Check out the link for the current implmentation). This project involves fine-tuning these analyses. 
+A machine learning module containing many of the common analyses. This project has been going on for some time now. It lives in the machineLearningCommon branch. The goal is to release the module with the following analyses - K-means clustering, random forest, KNN (Regression and Classification counterparts). The UI elements have already been made, and some of the analyses have basic functionality (Check out the [github link](https://github.com/jasp-stats/jasp-desktop/tree/machineLearningCommon/JASP-Engine/JASP/R) for the current implementation). This project involves fine-tuning these analyses. 
 
 Additionally, the student can implement SVM analysis.
 
@@ -82,3 +82,13 @@ If the student wishes to explore and implement the SVM, they are welcome. It wou
 This is an open ended project. The student will design unit-tests for the machine learning module for some of the analyses that already exists. It is not straightforward to implement the tests for the algorithms that use randomness. The deliverables and necessary knowledge are similar to the first project mentioned above.
 
 **Language** - R
+
+
+## 6. JASP results-page and editor functionalities
+
+Currently the jasp editor and display panel (which shows the analyses results) has limited functionality - adding notes to analyses. This project would involve adding capabilities like zoom, text editing, etc. This is an open ended project and we invite ideas for the same.
+
+**Language** - Javascript, C++
+
+**Recommendations** - A good proposal would involve the design/roadmap for different functionalities. The team invites new ideas for improving the functionalities.
+

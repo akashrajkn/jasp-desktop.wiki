@@ -86,7 +86,10 @@ This is an open ended project. The student will design unit-tests for the machin
 
 ## 6. JASP results-page and editor functionalities
 
-Currently the jasp editor and display panel (which shows the analyses results) has limited functionality - adding notes to analyses. This project would involve adding capabilities like zoom, text editing, etc. This is an open ended project and we invite ideas for the same.
+Currently the jasp editor and display panel (which shows the analyses results) has limited functionality - adding notes to analyses. 
+![jasp-editor](https://github.com/akashrajkn/jasp-desktop/blob/resources/Resources/editor.jpg)
+
+This project would involve adding capabilities like zoom, text editing, etc. This is an open ended project and we invite ideas for the same.
 
 **Language** - Javascript, C++
 

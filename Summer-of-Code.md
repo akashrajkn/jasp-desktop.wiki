@@ -93,5 +93,3 @@ This project would involve adding capabilities like zoom, text editing, etc. Thi
 
 **Language** - Javascript, C++
 
-**Recommendations** - A good proposal would involve the design/roadmap for different functionalities. The team invites new ideas for improving the functionalities.
-

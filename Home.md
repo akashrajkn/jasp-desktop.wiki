@@ -18,4 +18,7 @@ Development
 * [[Unit Tests|unitTests]] - Every R analysis should be accompanied by unit tests. This guide tells about the existing framework and writing new tests.
 * [[R style guide|rStyleGuide]] - Coding style guidelines.
 * [[Writing analyses for Humans|analysesHumans]]
+
+References
+----------
 * [[R package list|rPackageList]]

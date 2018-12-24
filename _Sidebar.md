@@ -11,5 +11,6 @@
   * [[Unit Tests|unitTests]]
   * [[R style guide|rStyleGuide]]
   * [[Writing analyses for Humans|analysesHumans]]
+* References
   * [[R package list|rPackageList]]
 * Analyses Help
